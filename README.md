@@ -4,7 +4,7 @@
 
 - 5,796 values in two files of the paper's qPCR source-data package (DataSheet5.zip) are reproduced exactly by NumPy's legacy generator seeded with 314159, seeded once and drawn in file order: the amplification curves of 27 wells (Delta_Rn, Raw_Fluorescence_FAM and Raw_Fluorescence_ROX, 3,240 cells) and then the melt curves of 18 wells (Melt_Derivative_-dRn_dT and Melt_Fluorescence, 2,556 cells).
 - The recipe is a smooth model curve plus normal noise: a logistic amplification curve placed 1.6 cycles after the well's Ct, and a Gaussian melt peak at the target's Tm. The melt "fluorescence" column is the running sum of the generated derivative, written in reverse temperature order.
-- All 45 generated wells are the H1975, PC9 and H1437 baseline wells. The other wells of the same files (BEAS-2B, A549, HCC827) contain no random component: smooth curves given by a formula.
+- All 45 generated wells (27 in the amplification file, 18 in the melt file) are the H1975, PC9 and H1437 baseline wells. The other wells of the same files (BEAS-2B, A549, HCC827) contain no random component: smooth curves given by a formula.
 - The paper describes the package as "instrument-generated" and its files as "SDS7500 raw export files"; every row of both files carries the status `SDS7500_EXPORT`. The paper states no seed 314159 and does not say that any qPCR values were simulated.
 
 **Paper.** Feng Zhou, Cheng Wang, Lizhi Mo, Xuan Sun, Ji Zhang. "DepPrior: integrating CRISPR dependency predictability with multi-omics reproducibility to prioritize candidate LUAD therapeutic targets." *Frontiers in Pharmacology* 2026; 17: 1859926.
